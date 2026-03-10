@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <title>Jean Dias - Portfólio</title>
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="index.html">JD.</a>
+
+            <nav class="nav-links">
+                <button id="theme-toggle">
+                    <img
+                        id="moon-icon"
+                        src="assets/images/moon-icon.svg"
+                        alt="Moon Icon"
+                    />
+                    <img
+                        id="sun-icon"
+                        src="assets/images/sun-icon.svg"
+                        alt="Sun Icon"
+                    />
+                </button>
+
+                <div class="link-items">
+                    <a href="#about">Sobre</a>
+                    <a href="#educational">Formação</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#contact">Contato</a>
+                </div>
+            </nav>
+
+            <button id="menu-toggle" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <main>
+            <!-- HERO -->
+            <section id="hero">
+                <h1>Olá, eu sou <span>Jean Dias</span></h1>
+                <p>
+                    Sou um Desenvolvedor Web apaixonado por criar experiências
+                    digitais incríveis e funcionais.
+                </p>
+                <a class="button-link" href="#portfolio">Veja meus projetos</a>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about">
+                <h2>Sobre Mim</h2>
+                <div class="about-wrapper">
+                    <div class="profile-image">
+                        <img
+                            src="assets/images/avatar.jpg"
+                            alt="Jean Hudson Alves Dias"
+                        />
+                    </div>
+                    <div class="about-description">
+                        <p>
+                            Me chamo Jean, tenho 26 anos e moro em Sorocaba, SP.
+                            Atualmente, estou mergulhado no universo da
+                            Engenharia de Software na Uninter, mas minha paixão
+                            por tecnologia vai muito além da sala de aula.
+                        </p>
+                        <p>
+                            Sou fascinado em dar vida a ideias através do
+                            desenvolvimento de aplicativos e encontrar soluções
+                            criativas para os mais diversos desafios.
+                        </p>
+                        <h3>Minhas Habilidades</h3>
+                        <div class="technologies">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Sass</span>
+                            <span>JavaScript</span>
+                            <span>TypeScript</span>
+                            <span>React</span>
+                            <span>NodeJS</span>
+                            <span>Tailwind CSS</span>
+                            <span>Firebase</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATIONAL  -->
+            <section id="educational">
+                <h2>Formação</h2>
+                <div class="education-container">
+                    <div class="education-item">
+                        <h3>Engenharia de Software</h3>
+                        <span class="education-place">Uninter</span>
+                        <span class="education-date">2025 - Atualmente</span>
+                        <p>
+                            Graduação focada em desenvolvimento de software,
+                            algoritmos, engenharia de requisitos e arquitetura
+                            de sistemas.
+                        </p>
+                    </div>
+
+                    <div class="education-item">
+                        <h3>Front-end do Zero</h3>
+                        <span class="education-place">
+                            Ri Happy + Digital Innovation One
+                        </span>
+                        <span class="education-date">2025</span>
+                        <p>
+                            Formação focada em desenvolvimento front-end com
+                            HTML, CSS e JavaScript, incluindo criação de páginas
+                            responsivas e fundamentos de programação web.
+                        </p>
+                    </div>
+
+                    <div class="education-item">
+                        <h3>Formação BiT - Desenvolvimento Front-end</h3>
+                        <span class="education-place">Vai na Web</span>
+                        <span class="education-date">2025</span>
+                        <p>
+                            Formação prática em desenvolvimento web com foco em
+                            criação de interfaces modernas, responsivas e uso de
+                            tecnologias como HTML, Sass, JavaScript, Vue e
+                            React.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PORTFOLIO -->
+            <section id="portfolio">
+                <h2>Meus Projetos</h2>
+                <div class="cards-container">
+                    <!-- Card do Projeto 1 -->
+                    <div class="card">
+                        <img
+                            src="assets/images/rest-countries-api-with-color-theme-switcher-screenshot.png"
+                            alt="REST Countries API with color theme switcher"
+                        />
+                        <div class="project-description">
+                            <h3>
+                                REST Countries API with color theme switcher
+                            </h3>
+                            <p>
+                                Interface para explorar dados de países,
+                                permitindo busca e filtragem por região.
+                                Implementado com um alternador de tema
+                                (light/dark) para melhor experiência do usuário.
+                            </p>
+                            <div class="technologies">
+                                <strong>Tecnologias:</strong>
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                                <span>REST API</span>
+                            </div>
+                            <div class="project-links">
+                                <a
+                                    href="https://rest-countries-api-with-color-theme-switcher-weld.vercel.app/"
+                                    target="_blank"
+                                >
+                                    Ver Demo
+                                </a>
+                                <a
+                                    href="https://github.com/JenaCarry/rest-countries-api-with-color-theme-switcher"
+                                    target="_blank"
+                                >
+                                    Código Fonte
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card do Projeto 2 -->
+                    <div class="card">
+                        <img
+                            src="assets/images/product-list-with-cart-screenshot.png"
+                            alt="Shopping Cart Application"
+                        />
+                        <div class="project-description">
+                            <h3>Shopping Cart Application</h3>
+                            <p>
+                                Aplicação que demonstra a lógica de um carrinho
+                                de compras. As funcionalidades incluem
+                                adicionar/remover itens, ajustar quantidades e
+                                visualizar um modal de confirmação do pedido.
+                            </p>
+                            <div class="technologies">
+                                <strong>Tecnologias:</strong>
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a
+                                    href="https://product-list-with-cart-lyart.vercel.app/"
+                                    target="_blank"
+                                >
+                                    Ver Demo
+                                </a>
+                                <a
+                                    href="https://github.com/JenaCarry/product-list-with-cart"
+                                    target="_blank"
+                                >
+                                    Código Fonte
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card do Projeto 3 -->
+                    <div class="card">
+                        <img
+                            src="assets/images/todo-app-screenshot.jpg"
+                            alt="Todo App"
+                        />
+                        <div class="project-description">
+                            <h3>Todo App</h3>
+                            <p>
+                                Aplicação to-do com design responsivo, tema
+                                claro/escuro e funcionalidade de drag-and-drop
+                                para reordenar tarefas. Os dados persistem no
+                                navegador através do local storage.
+                            </p>
+                            <div class="technologies">
+                                <strong>Tecnologias:</strong>
+                                <span>React</span>
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                                <span>Dnd-Kit</span>
+                            </div>
+                            <div class="project-links">
+                                <a
+                                    href="https://todo-app-jenacarry.vercel.app/"
+                                    target="_blank"
+                                >
+                                    Ver Demo
+                                </a>
+                                <a
+                                    href="https://github.com/JenaCarry/todo-app"
+                                    target="_blank"
+                                >
+                                    Código Fonte
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact">
+                <h2>Vamos Conversar!</h2>
+                <p>
+                    Estou sempre aberto a novas oportunidades e colaborações.
+                    Sinta-se à vontade para entrar em contato.
+                </p>
+                <a class="button-link" href="mailto:jeandaisu@gmail.com">
+                    Enviar E-mail
+                </a>
+                <!-- Usando SVG para mudar cor do ícone -->
+                <div class="contact-links">
+                    <a href="https://github.com/JenaCarry" target="_blank">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="feather feather-github"
+                        >
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                            />
+                        </svg>
+                        <!-- <img src="assets/images/github-icon.svg" alt="Github" /> -->
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/jean-h-dias/"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="feather feather-linkedin"
+                        >
+                            <path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                            />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <!-- <img
+                            src="assets/images/linkedin-icon.svg"
+                            alt="LinkedIn"
+                        /> -->
+                    </a>
+                    <a
+                        href="https://www.instagram.com/jean__said/"
+                        target="_blank"
+                    >
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="feather feather-instagram"
+                        >
+                            <rect
+                                x="2"
+                                y="2"
+                                width="20"
+                                height="20"
+                                rx="5"
+                                ry="5"
+                            />
+                            <path
+                                d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                            />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                        <!-- <img
+                            src="assets/images/instagram-icon.svg"
+                            alt="Instagram"
+                        /> -->
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <div>
+                <p>&copy; 2026 Jean Dias. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+        <script src="assets/js/index.js"></script>
+    </body>
+</html>
