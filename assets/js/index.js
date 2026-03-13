@@ -53,3 +53,36 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
         navLinks.classList.remove("active");
     });
 });
+
+const form = document.getElementById("contact-form");
+const emailInput = document.getElementById("email");
+const modal = document.getElementById("success-modal");
+const closeModal = document.getElementById("close-modal");
+const errorMessage = document.querySelector(".error-message");
+
+function validateEmail(email) {
+    const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return regex.test(email);
+}
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const email = emailInput.value.trim();
+
+    if (!validateEmail(email)) {
+        errorMessage.textContent = "Digite um email válido.";
+        return;
+    }
+
+    errorMessage.textContent = "";
+
+    // Simular envio
+    modal.classList.add("show");
+
+    form.reset();
+});
+
+closeModal.addEventListener("click", () => {
+    modal.classList.remove("show");
+});

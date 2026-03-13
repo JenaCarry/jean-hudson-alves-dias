@@ -68,15 +68,39 @@
                     </div>
                     <div class="about-description">
                         <p>
-                            Me chamo Jean, tenho 26 anos e moro em Sorocaba, SP.
-                            Atualmente, estou mergulhado no universo da
-                            Engenharia de Software na Uninter, mas minha paixão
-                            por tecnologia vai muito além da sala de aula.
+                            Me chamo Jean, tenho 26 anos e moro em Sorocaba –
+                            SP. Atualmente curso Engenharia de Software pela
+                            Uninter e estou em constante evolução no universo da
+                            tecnologia e do desenvolvimento de software.
                         </p>
                         <p>
-                            Sou fascinado em dar vida a ideias através do
-                            desenvolvimento de aplicativos e encontrar soluções
-                            criativas para os mais diversos desafios.
+                            Meu objetivo é crescer profissionalmente como
+                            desenvolvedor, contribuir em projetos relevantes e
+                            continuar aprendendo cada vez mais dentro da área de
+                            tecnologia.
+                        </p>
+                        <p>
+                            Tenho grande interesse em transformar ideias em
+                            soluções digitais, desenvolvendo aplicações
+                            modernas, funcionais e com boa experiência para o
+                            usuário. Gosto de aprender novas tecnologias e
+                            aprimorar minhas habilidades através de projetos
+                            práticos.
+                        </p>
+
+                        <p>
+                            Além da programação, gosto de explorar novas
+                            ferramentas, estudar desenvolvimento web e
+                            acompanhar novidades do mundo da tecnologia. Também
+                            valorizo momentos de lazer, como assistir filmes,
+                            ouvir música e passar tempo com amigos e família.
+                        </p>
+
+                        <p>
+                            Meu objetivo é crescer profissionalmente como
+                            desenvolvedor, contribuir em projetos relevantes e
+                            continuar aprendendo cada vez mais dentro da área de
+                            tecnologia.
                         </p>
                         <h3>Minhas Habilidades</h3>
                         <div class="technologies">
@@ -264,11 +288,36 @@
                 <h2>Vamos Conversar!</h2>
                 <p>
                     Estou sempre aberto a novas oportunidades e colaborações.
-                    Sinta-se à vontade para entrar em contato.
+                    Envie uma mensagem!
                 </p>
-                <a class="button-link" href="mailto:jeandaisu@gmail.com">
-                    Enviar E-mail
-                </a>
+
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="email">Seu Email</label>
+                        <input type="email" id="email" name="email" required />
+                        <small class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Digite aqui..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button-link action">
+                        Enviar Mensagem
+                    </button>
+                </form>
                 <!-- Usando SVG para mudar cor do ícone -->
                 <div class="contact-links">
                     <a href="https://github.com/JenaCarry" target="_blank">
@@ -353,6 +402,15 @@
                     </a>
                 </div>
             </section>
+
+            <!-- MODAL -->
+            <div id="success-modal" class="modal">
+                <div class="modal-content">
+                    <h3>Mensagem enviada!</h3>
+                    <p>Obrigado pelo contato. Responderei em breve.</p>
+                    <button id="close-modal">Fechar</button>
+                </div>
+            </div>
         </main>
 
         <!-- FOOTER -->
